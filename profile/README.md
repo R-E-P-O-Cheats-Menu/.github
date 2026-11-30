@@ -6,7 +6,7 @@ This type of software is associated with claims of additional gameplay options a
 
 ## 📥 Download R.E.P.O Cheats Menu
 
-[![DOWNLOAD R.E.P.O CHEATS MENU](https://img.shields.io/badge/DOWNLOAD-REPO_CHEATS_MENU-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD R.E.P.O CHEATS MENU](https://img.shields.io/badge/DOWNLOAD-REPO_CHEATS_MENU-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 ⚠️ **Download Notice:** The supplied link and its contents have not been independently verified. Be careful when downloading or opening unfamiliar files.
 
